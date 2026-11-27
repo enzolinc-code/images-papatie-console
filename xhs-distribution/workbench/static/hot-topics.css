@@ -1,0 +1,37 @@
+.hot-topic-button{display:inline-flex;align-items:center;gap:7px}
+.hot-topic-button i{font-style:normal;color:var(--red);font-size:18px;line-height:1}
+.hot-topics-backdrop{position:fixed;inset:0;z-index:70;background:#181a2073;opacity:0;pointer-events:none;transition:opacity .2s}
+.hot-topics-backdrop.open{opacity:1;pointer-events:auto}
+.hot-topics-drawer{position:fixed;z-index:71;right:0;top:0;height:100vh;width:min(520px,100vw);background:#fff;box-shadow:-16px 0 40px #11182722;transform:translateX(105%);transition:transform .24s ease;display:flex;flex-direction:column}
+.hot-topics-drawer.open{transform:none}
+.hot-topic-head{padding:24px 24px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.hot-topic-head .eyebrow{margin-bottom:5px}
+.hot-topic-head h2{font-size:21px;margin:0 0 3px}
+.hot-topic-head p:last-child{font-size:12px;color:var(--muted);margin:0}
+.hot-topic-close{border:0;background:#f5f6f8;border-radius:50%;width:32px;height:32px;font-size:22px;color:#777}
+.hot-topic-status{margin:14px 24px 0;padding:9px 11px;border-radius:6px;background:#fafbfc;color:#727783;font-size:11px;line-height:1.6}
+.hot-topic-status.warn{background:#fff7e9;color:#98651c}
+.hot-topic-form{padding:16px 24px;border-bottom:1px solid var(--line)}
+.hot-topic-form .form-row{margin-bottom:12px}
+.hot-topic-form .field{background:#fff}
+.hot-topic-scan{width:100%}
+.hot-topic-feedback{font-size:11px;color:var(--muted);text-align:center;margin-top:9px}
+.hot-topic-list-head{display:flex;justify-content:space-between;padding:13px 24px 7px;font-size:12px}
+.hot-topic-list-head span{color:var(--muted)}
+.hot-topic-list{padding:0 24px 92px;overflow:auto;flex:1}
+.hot-topic-card{border:1px solid var(--line);border-radius:9px;padding:14px;margin:9px 0;transition:.15s;cursor:pointer}
+.hot-topic-card.selected{border-color:#f19aa6;background:#fff9fa}
+.hot-topic-card-top{display:flex;gap:10px;align-items:flex-start}
+.hot-topic-card input{accent-color:var(--red);margin-top:4px}
+.hot-topic-name{font-size:15px;font-weight:750;overflow-wrap:anywhere}
+.hot-topic-trend{margin-left:auto;border-radius:999px;padding:3px 8px;font-size:10px;white-space:nowrap;background:#f6f2e9;color:#7f6a48}
+.hot-topic-trend.升温{color:#c4374e;background:#fff0f2}
+.hot-topic-trend.平稳{color:#47756a;background:#edf6f2}
+.hot-topic-trend.降温{color:#647082;background:#eff2f5}
+.hot-topic-stats{display:flex;flex-wrap:wrap;gap:12px;color:var(--muted);font-size:10px;margin:8px 0}
+.hot-topic-sample{font-size:11px;color:#555b67;background:#f7f8fa;border-radius:6px;padding:8px 10px;margin-top:8px;overflow-wrap:anywhere}
+.hot-topic-card .small{margin-top:6px}
+.hot-topic-footer{border-top:1px solid var(--line);padding:14px 24px;display:flex;align-items:center;gap:12px;background:#fff}
+.hot-topic-selection{flex:1;min-width:0;color:var(--muted);font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hot-topic-empty{padding:32px 12px;text-align:center;color:var(--muted);font-size:12px}
+@media(max-width:760px){.hot-topic-head{padding:20px}.hot-topic-form,.hot-topic-list-head,.hot-topic-footer{padding-left:18px;padding-right:18px}.hot-topic-list{padding-left:18px;padding-right:18px}.hot-topics-drawer{width:100vw}}
